@@ -5,6 +5,7 @@ export interface Product {
 	img?: string;
 	price: number;
 	rating: number;
+	line: string;
 }
 
 export interface CartItem extends Product {

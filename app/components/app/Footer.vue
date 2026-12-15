@@ -10,14 +10,12 @@
 <template>
 	<footer class="w-full flex flex-col">
 		<!-- Верхняя секция (CTA) -->
-		<div
-			class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 text-start"
-		>
+		<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 text-start">
 			<h2 class="text-[#F6B419]">READY FOR THE BLITZ?</h2>
 			<h3 class="text-[#1BE613] mt-4">FIND YOUR ENERGY.</h3>
 			<p class="mt-6">
-				Discover your favourite flavour and join the
-				SternenBlitz experience.
+				Discover your favourite flavour and join the SternenBlitz
+				experience.
 			</p>
 		</div>
 
@@ -40,17 +38,13 @@
 					</svg>
 
 					<div class="flex items-center gap-1">
-						<span class="text-[#F6B419]">
-							STERNENBLITZ
-						</span>
+						<span class="text-[#F6B419]"> STERNENBLITZ </span>
 						<span class="text-[#1BE613]">ENERGY</span>
 					</div>
 				</NuxtLink>
 
 				<!-- Навигация -->
-				<nav
-					class="uppercase flex items-center gap-4 [&>*:not(:last-child)]:flex [&>*:not(:last-child)]:items-center [&>*:not(:last-child)]:gap-4 [&>*:not(:last-child)]:after:content-[''] [&>*:not(:last-child)]:after:w-1 [&>*:not(:last-child)]:after:h-1 [&>*:not(:last-child)]:after:rounded-full [&>*:not(:last-child)]:after:bg-gray-400"
-				>
+				<nav class="max-lg:flex-col uppercase flex items-center gap-4">
 					<NuxtLink
 						v-for="item in navItems"
 						:to="item.to"
